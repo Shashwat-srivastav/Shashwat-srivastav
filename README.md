@@ -10,13 +10,13 @@
 
 ## Evidence Grid
 
-| 🏆 TOP 10 GLOBAL | 📈 21 ALPHAS | 📊 2.5 PEAK SHARPE | 📄 IEEE ICIP | 🛰️ ITU AWARD | ✈️ 2 INVITATIONS |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| Avenir × HKU | WorldQuant BRAIN | Live Trading | Workshops 2026 | Innovation Award | Fully Funded |
-| 1,171 participants | Gold tier | +4.3% net return | Accepted paper | 6 of 27 finalists | HKU + Geneva |
-| 200+ universities | | | | | |
+| 🏆 TOP 10 GLOBAL | 📈 21 ALPHAS | 📄 IEEE ICIP | 🛰️ ITU AWARD | ✈️ 2 INVITATIONS |
+|:---:|:---:|:---:|:---:|:---:|
+| Avenir × HKU | WorldQuant BRAIN | 2026 Grand Challenge | Innovation Award | Fully Funded |
+| 1,171 participants | Gold tier | Accepted two-page abstract | 6 of 27 finalists | HKU + Geneva |
+| 200+ universities | | | | |
 
-**Verification:** [Avenir × HKU](https://www.hkubs.hku.hk/media/school-news/web3-competition-brought-by-hku-business-school-and-avenirgroup/) · [ITU Results](https://aiforgood.itu.int/from-orbit-to-impact-celebrating-the-winners-of-the-ai-and-space-computing-challenge/) · [Portfolio](https://shashwat-srivastav.github.io/portfolio/)
+**Verification:** [Avenir × HKU](https://www.hkubs.hku.hk/media/press-release/web3-competition-brought-by-hku-business-school-and-avenir-group/) · [ITU Results](https://aiforgood.itu.int/from-orbit-to-impact-celebrating-the-winners-of-the-ai-and-space-computing-challenge/) · [Portfolio](https://shashwat-srivastav.github.io/portfolio/)
 
 ---
 
@@ -57,7 +57,7 @@ Two official invitations, two countries, both fully funded.
 
 **Why this matters:**
 
-These invitations were **earned through results**, not applications. Avenir invited the Top 10 finalists from 1,171 participants. ITU invited only the 41 awarded teams from 258 entrants across 36 countries.
+These invitations were **earned through results**, not applications. Avenir invited the Top 10 finalists from 1,171 participants. In the ITU challenge, 41 teams won awards out of [258 entrants from 36 countries](https://www.ecns.cn/cns-wire/2026-07-10/detail-ihfhemcv3618490.shtml).
 
 > *Visa officers don't sign these documents. Result-based invitations do.*
 
@@ -84,19 +84,16 @@ These invitations were **earned through results**, not applications. Avenir invi
 
 | Metric | Value |
 |---|---|
-| Net Return | **+4.3%** |
-| Peak Sharpe | **2.5** |
-| P&L | **+540 USDT** |
 | Rank | **Top 10 / 1,171** |
 | Prize Pool | US$50,000 |
 
-**Verification:** [HKU Business School](https://www.hkubs.hku.hk/media/school-news/web3-competition-brought-by-hku-business-school-and-avenirgroup/) · [Kaggle](https://www.kaggle.com/competitions/avenir-hku-web) · [Finalists](https://phemex.com/news/article/finalists-announced-for-avenirhkuweb30-quant-trading-challenge-38180)
+**Verification:** [HKU Business School](https://www.hkubs.hku.hk/media/press-release/web3-competition-brought-by-hku-business-school-and-avenir-group/) · [Kaggle](https://www.kaggle.com/competitions/avenir-hku-web) · [Finalists](https://phemex.com/news/article/finalists-announced-for-avenirhkuweb30-quant-trading-challenge-38180)
 
 ---
 
 ### 🧮 Alpha Research — WorldQuant BRAIN
 
-**21 Accepted Alphas · Gold Tier · Peak Sharpe 2.10**
+**21 Accepted Alphas · Gold Tier**
 
 Systematic alpha construction and factor research across multiple market regimes.
 
@@ -135,7 +132,7 @@ Systematic alpha construction and factor research across multiple market regimes
 
 **Named among six Track 2 Innovation Award recipients** in ITU's official results announcement, 7 July 2026.
 
-**Invitation:** Official international invitation to the awards ceremony at the AI for Good Global Summit, Geneva, 7–10 July 2026. Issued to the 41 awarded teams, not all 106 finalists.
+**Invitation:** Official international invitation to the awards ceremony at the AI for Good Global Summit, Geneva, 7–10 July 2026.
 
 **Field:**
 
@@ -151,17 +148,15 @@ Systematic alpha construction and factor research across multiple market regimes
 
 **Co-hosts:** ITU (UN agency) · Zhejiang Lab · CBAS · CAICT
 
-**Research output:** Manuscript under review at **ITU Journal on Future and Evolving Technologies** (Manuscript ID ITUJ-2026-0045).
-
 **Verification:** [ITU Results](https://aiforgood.itu.int/from-orbit-to-impact-celebrating-the-winners-of-the-ai-and-space-computing-challenge/) · [Challenge Rules](https://aiforgood.itu.int/ai-and-space-computing-challenge/) · [Entrant Pool](https://www.ecns.cn/cns-wire/2026-07-10/detail-ihfhemcv3618490.shtml)
 
 ---
 
-### 📡 Sentinel-1 RFI Detection — IEEE ICIP Workshops 2026
+### 📡 Sentinel-1 RFI Detection — IEEE ICIP 2026 Grand Challenge
 
 **Physics-Constrained Dual-Architecture Ensemble**
 
-**Accepted paper.** Gaur & Srivastava (second author).
+**Two-page abstract #4247, accepted.** Gaur & Srivastava (second author).
 
 **Why this matters:** Standard image classification treats satellite data as arbitrary images. This fails when the physics of the sensor matters.
 
@@ -217,7 +212,7 @@ Every project I publish includes:
 ## Trajectory
 
 ```
-2023: ML Engineering (MLH Fellowship, OWASP, Backend)
+2023: ML and Backend Engineering
        │
        ▼
 2024: Scientific ML (RIC Presentation, S2WISH begins)
@@ -226,7 +221,7 @@ Every project I publish includes:
 2025: Quantitative Research (WorldQuant BRAIN, Avenir × HKU)
        │
        ▼
-2026: Peer-Reviewed Research (IEEE ICIP, ITU Award, J-FET under review)
+2026: AI evaluation research (NeurIPS 2026 PAIEC paper, IEEE ICIP 2026 Grand Challenge abstract, ITU Innovation Award)
 ```
 
 The throughline: **building models that survive contact with reality.**
@@ -251,15 +246,14 @@ Mostly Python. Occasionally Docker gets involved. Nobody is happy.
 |---|---|
 | HackVSIT 5.0 | 1st Runner-Up, 150+ teams |
 | MLH Hacky New Year | Most Innovative Hack (ColabWorks) |
-| Meta Hacker Cup 2025 | Global rank 4,042 / 20,000+ |
-| MLH Fellowship | Advanced to project-matching stage |
+| Meta Hacker Cup 2025 | Round 1 rank 4,061 |
 | RIC 2024, IIT Guwahati | Oral presentation (Dyslexia subtype classification) |
 
 ---
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/shashwat-srivastava-08394a225/) · [X](https://x.com/shashwat1322) · [Email](mailto:shashwat1322001@gmail.com) · [Portfolio](https://shashwat-srivastav.github.io/portfolio/)
+[LinkedIn](https://www.linkedin.com/in/shashwat-srivastav/) · [X](https://x.com/shashwat1322) · [Email](mailto:shashwat1322001@gmail.com) · [Portfolio](https://shashwat-srivastav.github.io/portfolio/)
 
 ---
 
