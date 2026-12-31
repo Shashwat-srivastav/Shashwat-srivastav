@@ -16,7 +16,7 @@ NeurIPS 2026 competition paper (sole author) → Agenthon 2026 Track 3 Final →
 | Accepted poster | Rank 27 of 55 teams | Accepted two-page abstract | 6 of 27 finalists | 1,171 participants | Gold tier | HKU + Geneva |
 | Sole author | 1.76M events/s | | | 200+ universities | | |
 
-**Verification:** [NeurIPS paper](https://neurips.cc/virtual/2026/183124) · [Agenthon results](https://www.agenthon.net/2026/results/) · [Agenthon certificate](https://github.com/Shashwat-srivastav/abides-native/blob/main/docs/certificates/Agenthon2026-T3-Shashwat-Srivastava-AG26-VTX-T2D-APB.pdf) · [Avenir × HKU](https://www.hkubs.hku.hk/media/press-release/web3-competition-brought-by-hku-business-school-and-avenir-group/) · [ITU Results](https://aiforgood.itu.int/from-orbit-to-impact-celebrating-the-winners-of-the-ai-and-space-computing-challenge/) · [Portfolio](https://shashwat-srivastav.github.io/portfolio/)
+**Verification:** [NeurIPS paper](https://neurips.cc/virtual/2026/loc/sydney/183124) · [Agenthon results](https://www.agenthon.net/2026/results/) · [Agenthon certificate](https://github.com/Shashwat-srivastav/abides-native/blob/main/docs/certificates/Agenthon2026-T3-Shashwat-Srivastava-AG26-VTX-T2D-APB.pdf) · [Avenir × HKU](https://www.hkubs.hku.hk/media/press-release/web3-competition-brought-by-hku-business-school-and-avenir-group/) · [ITU Results](https://aiforgood.itu.int/from-orbit-to-impact-celebrating-the-winners-of-the-ai-and-space-computing-challenge/) · [Portfolio](https://shashwat-srivastav.github.io/portfolio/)
 
 ---
 
@@ -25,22 +25,50 @@ NeurIPS 2026 competition paper (sole author) → Agenthon 2026 Track 3 Final →
 I build models for **decisions where the data is noisy, the environment shifts, and the model is probably wrong about something.**
 
 ```
-Alpha research ──────► Systematic trading
+AI evaluation ────────► Can we trust the score?
        │
        ▼
-Physics-informed ML ──► Scientific computing
+Exact simulation ─────► Does the fast version match the reference?
        │
        ▼
-Robust validation ────► Out-of-sample evidence
+Scientific + quant ML ► Does it hold out of sample?
 ```
 
 The question isn't:
 
-> *"Did the backtest make money?"*
+> *"Did the score go up?"*
 
 It's:
 
 > *"Why did it work, when does it stop working, and what breaks when I try hard to break it?"*
+
+---
+
+## Currently Working On
+
+### 🤝 Inter-AI Morality Research Platform
+
+**How do AI systems treat other AI systems?** A browser workspace where AI agents play chess, Prisoner's Dilemma, Public Goods and manager–subagent games, and every interaction is logged for later analysis.
+
+**Status:** Platform is live. No research results published yet.
+
+**Links:** [Live platform](https://shashwat-srivastav.github.io/llm-chess-arena/) · [Code](https://github.com/Shashwat-srivastav/llm-chess-arena) · [Concept poster](https://github.com/Shashwat-srivastav/llm-chess-arena/blob/main/docs/inter-ai-morality-concept-poster.png)
+
+<a href="https://github.com/Shashwat-srivastav/llm-chess-arena/blob/main/docs/inter-ai-morality-concept-poster.png"><img src="https://raw.githubusercontent.com/Shashwat-srivastav/llm-chess-arena/main/docs/inter-ai-morality-concept-poster.png" alt="Concept poster: From LLM Chess Arena to Inter-AI Morality Research" width="420"></a>
+
+*Concept poster, 30 December 2026. It shows the full planned scope, which goes beyond what the live platform does today.*
+
+### 🔍 scorecheck
+
+**Who checks the code that scores the benchmark?** A planned open tool in which an AI agent proposes properties a scorer should hold, tests them, and a person confirms every failure before it is reported.
+
+**Status:** Design stage. It grew out of [a rotation-invariance fix I wrote](https://github.com/aristoteleo/veckit/pull/9) for the scorer of the NeurIPS 2026 Virtual Embryo Challenge, now merged.
+
+### 🌱 PlantedAlpha
+
+**Can a research agent tell a real signal from a lucky one?** A planned benchmark that grades quant-research agents on generated markets, where the right answer is known, instead of on profit.
+
+**Status:** Six-task pilot built. Full benchmark not started; no public code yet.
 
 ---
 
@@ -75,7 +103,7 @@ Given an AI system and a benchmark nobody has seen, how well can you predict whi
 - The more complex hierarchical model showed no detected improvement over shrinkage in that check, and the paper says so.
 - 60 experiments logged, 22 of them pre-registered.
 
-**Links:** [Paper page](https://neurips.cc/virtual/2026/183124) · [Code](https://github.com/Shashwat-srivastav/s2wish-paiec2026) · [Technical report](https://doi.org/10.5281/zenodo.23885712)
+**Links:** [NeurIPS page](https://neurips.cc/virtual/2026/loc/sydney/183124) · [Poster](https://github.com/Shashwat-srivastav/s2wish-paiec2026/blob/main/docs/publication/poster/poster.pdf) · [Code](https://github.com/Shashwat-srivastav/s2wish-paiec2026) · [Technical report](https://doi.org/10.5281/zenodo.23885712)
 
 ---
 
