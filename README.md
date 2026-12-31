@@ -1,22 +1,22 @@
 # Shashwat Srivastava
 
-### Quantitative ML Researcher
+### AI Evaluation Researcher
 
-**Systematic Trading · Scientific ML · Peer-Reviewed Research**
+**Predictive AI Evaluation · Exact Simulation · Scientific ML · Quantitative Research**
 
-21 accepted alphas → Top 10 Global (1,171 participants) → IEEE ICIP 2026 → ITU Innovation Award → 2 Funded International Invitations
+NeurIPS 2026 competition paper (sole author) → Agenthon 2026 Track 3 Final → IEEE ICIP 2026 Grand Challenge abstract → ITU Innovation Award → Top 10 Global, Avenir × HKU → 21 accepted alphas
 
 ---
 
 ## Evidence Grid
 
-| 🏆 TOP 10 GLOBAL | 📈 21 ALPHAS | 📄 IEEE ICIP | 🛰️ ITU AWARD | ✈️ 2 INVITATIONS |
-|:---:|:---:|:---:|:---:|:---:|
-| Avenir × HKU | WorldQuant BRAIN | 2026 Grand Challenge | Innovation Award | Fully Funded |
-| 1,171 participants | Gold tier | Accepted two-page abstract | 6 of 27 finalists | HKU + Geneva |
-| 200+ universities | | | | |
+| 🧪 NEURIPS 2026 | ⚙️ AGENTHON 2026 | 📄 IEEE ICIP | 🛰️ ITU AWARD | 🏆 TOP 10 GLOBAL | 📈 21 ALPHAS | ✈️ 2 INVITATIONS |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| PAIEC competition paper | Track 3 Final | 2026 Grand Challenge | Innovation Award | Avenir × HKU | WorldQuant BRAIN | Fully Funded |
+| Accepted poster | Rank 27 of 55 teams | Accepted two-page abstract | 6 of 27 finalists | 1,171 participants | Gold tier | HKU + Geneva |
+| Sole author | 1.76M events/s | | | 200+ universities | | |
 
-**Verification:** [Avenir × HKU](https://www.hkubs.hku.hk/media/press-release/web3-competition-brought-by-hku-business-school-and-avenir-group/) · [ITU Results](https://aiforgood.itu.int/from-orbit-to-impact-celebrating-the-winners-of-the-ai-and-space-computing-challenge/) · [Portfolio](https://shashwat-srivastav.github.io/portfolio/)
+**Verification:** [NeurIPS paper](https://neurips.cc/virtual/2026/183124) · [Agenthon results](https://www.agenthon.net/2026/results/) · [Agenthon certificate](https://github.com/Shashwat-srivastav/abides-native/blob/main/docs/certificates/Agenthon2026-T3-Shashwat-Srivastava-AG26-VTX-T2D-APB.pdf) · [Avenir × HKU](https://www.hkubs.hku.hk/media/press-release/web3-competition-brought-by-hku-business-school-and-avenir-group/) · [ITU Results](https://aiforgood.itu.int/from-orbit-to-impact-celebrating-the-winners-of-the-ai-and-space-computing-challenge/) · [Portfolio](https://shashwat-srivastav.github.io/portfolio/)
 
 ---
 
@@ -64,6 +64,33 @@ These invitations were **earned through results**, not applications. Avenir invi
 ---
 
 ## Selected Work
+
+### 🧪 Predicting AI Performance on Unseen Benchmarks — NeurIPS 2026
+
+**Predictive AI Evaluation Competition (PAIEC) · Accepted poster · Sole author**
+
+Given an AI system and a benchmark nobody has seen, how well can you predict which items it gets right from at most 31 labels?
+
+- Plain shrinkage beat the official baseline on **82 of 89** held-out public benchmarks in a pre-registered check.
+- The more complex hierarchical model showed no detected improvement over shrinkage in that check, and the paper says so.
+- 60 experiments logged, 22 of them pre-registered.
+
+**Links:** [Paper page](https://neurips.cc/virtual/2026/183124) · [Code](https://github.com/Shashwat-srivastav/s2wish-paiec2026) · [Technical report](https://doi.org/10.5281/zenodo.23885712)
+
+---
+
+### ⚙️ abides-native — Bit-Exact Market Simulator in C++
+
+**Agenthon 2026 Track 3 (NeurIPS 2026 Competition Track) · Rank 27 of 55 teams in the Final · 1.76M events/s**
+
+A C++ reimplementation of the ABIDES market simulator that produces the same traces as the Python reference, row for row.
+
+- All 65 public scenarios and all 1,318 stored fuzz cases match the reference.
+- Every scored Development upload is documented, including the ones that made it slower.
+
+**Links:** [Code](https://github.com/Shashwat-srivastav/abides-native) · [Report](https://doi.org/10.5281/zenodo.23298302) · [Official results](https://www.agenthon.net/2026/results/) · [Certificate](https://github.com/Shashwat-srivastav/abides-native/blob/main/docs/certificates/Agenthon2026-T3-Shashwat-Srivastava-AG26-VTX-T2D-APB.pdf) (reference AG26-VTX-T2D-APB, [verify here](https://www.agenthon.net/verify/))
+
+---
 
 ### 📈 Systematic Trading — Avenir × HKU Web3.0 Quant Trading Challenge 2025
 
