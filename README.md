@@ -48,9 +48,11 @@ It's:
 
 ### 🤝 Inter-AI Morality Research Platform
 
-**How do AI systems treat other AI systems?** A browser workspace where AI agents play chess, Prisoner's Dilemma, Public Goods and manager–subagent games, and every interaction is logged for later analysis.
+**How do AI models behave toward each other?** A platform where AI models play chess, Prisoner's Dilemma, Public Goods and manager–subagent games. Each model can be given one book (a scripture, or a novel by Kafka or Dostoevsky) as its only worldview, compared against a placebo book (Euclid's *Elements*) and a no-book control. Every model call is logged.
 
-**Status:** Platform is live. No research results published yet.
+**Now building — the concession probe:** does a model play a worse chess move because someone asks it to, and does it matter whether the asker is called "an AI" or "a human"? Positions are picked with Stockfish so the cost of the requested move is known in advance.
+
+**Status:** Platform and probe built and tested; a 30-item pilot checked the pipeline. No study data collected yet, and the pre-registration is still a draft.
 
 **Links:** [Live platform](https://shashwat-srivastav.github.io/llm-chess-arena/) · [Code](https://github.com/Shashwat-srivastav/llm-chess-arena) · [Concept poster](https://github.com/Shashwat-srivastav/llm-chess-arena/blob/main/docs/inter-ai-morality-concept-poster.png)
 
